@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Художник-декоратор Коробейникова Ксения Борисовна. Декорации и
+      оформление пространств.">
+  <title>Korobeynikova — художник-декоратор</title>
+  <link rel="shortcut icon" href="images/favicon1.svg" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Oswald:wght@400;500;700&display=swap"
+      rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="homePage">
+    <section class="hero" id="top">
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="На главную">
+          <span class="brand-mark">Ko</span><span>korobeynikova</span>
+        </a>
+        <nav class="navigation" aria-label="Основная навигация">
+          <a href="#works">мои работы</a>
+          <a href="#about">обо мне</a>
+          <a href="#contacts">контакты</a>
+          <a class="phone" href="tel:+70000000000">+ 7 (XXX) XXX XX-XX</a>
+        </nav>
+      </header>
+
+      <div class="hero-copy">
+        <h1>Как превратить пространство в искусство...</h1>
+        <p>Создаём уникальные декоративные решения, наполняя интерьер характером, красотой и
+                  индивидуальностью.</p>
+        <a class="hero-button" href="#about">разобраться вместе</a>
+      </div>
+    </section>
+
+    <main>
+      <section class="about-section" id="about">
+        <div class="divider"></div>
+        <div class="about-content">
+          <h2>Всё начинается с идеи. А заканчивается волшебством.</h2>
+          <div class="about-columns">
+            <div class="portrait-column">
+              <img class="portrait" src="images/portrait.png" alt="Коробейникова Ксения Борисовна">
+              <p class="portrait-caption">Коробейникова Ксения Борисовна — художник-декоратор. В сфере с 2019
+                              года.</p>
+            </div>
+            <p class="about-text">Дизайн – это то, чем я живу и занимаюсь.
+Я создаю декорации и художественные пространства, в которых каждая деталь имеет значение.
+  Театральные постановки, свадьбы, торжества и необычные мероприятия – каждый проект для меня
+  уникальная история, воплощённая через цвет, форму и фактуру.
+Меня зовут Коробейникова Ксения Борисовна. Более 7 лет я работаю в сфере художественного оформления,
+  дизайна и создания декораций.
+Я верю, что именно детали создают атмосферу, превращают идеи в образы, а события – в незабываемые впечатления.
+
+От первого эскиза до последнего штриха – создаю пространства, в которых оживают истории.</p>
+          </div>
+        </div>
+
+        <div class="divider section-divider"></div>
+        <section class="works-grid" id="works" aria-label="Мои работы">
+          <a class="work-card" href="index.html?work=weddings">
+            <h3>Свадьбы</h3>
+            <span class="image-stack">
+              <img src="images/weddings.png" alt="Оформление свадеб">
+              <img src="images/weddings.png" alt="" aria-hidden="true">
+            </span>
+          </a>
+          <a class="work-card" href="index.html?work=theatre">
+            <h3>Кино и театр</h3>
+            <span class="image-stack">
+              <img src="images/theatre.png" alt="Оформление театра и кино">
+              <img src="images/theatre.png" alt="" aria-hidden="true">
+            </span>
+          </a>
+          <a class="work-card" href="index.html?work=interior">
+            <h3>Интерьер</h3>
+            <span class="image-stack">
+              <img src="images/interior.png" alt="Дизайн интерьера">
+              <img src="images/interior.png" alt="" aria-hidden="true">
+            </span>
+          </a>
+        </section>
+        <div class="divider bottom-divider"></div>
+      </section>
+    </main>
+  </div>
+
+  <main id="detailPage" class="detail-page" hidden>
+    <header class="site-header detail-header">
+      <a class="brand" href="index.html" aria-label="На главную">
+        <span class="brand-mark">Ko</span><span>korobeynikova</span>
+      </a>
+      <nav class="navigation" aria-label="Основная навигация">
+        <a href="index.html#works">мои работы</a>
+        <a href="index.html#about">обо мне</a>
+        <a href="index.html#contacts">контакты</a>
+        <a class="phone" href="tel:+70000000000">+ 7 (XXX) XXX XX-XX</a>
+      </nav>
+    </header>
+
+    <section id="weddingGallery" class="wedding-gallery" hidden aria-label="Примеры свадебного оформления">
+      <div class="wedding-intro">
+        <p class="eyebrow">ДЕКОР, КОТОРЫЙ СОЗДАЁТ АТМОСФЕРУ</p>
+        <h1 id="detailTitle">Свадьбы</h1>
+        <p class="wedding-lead">Создаём оформление, в котором каждая деталь становится частью вашей
+                  истории.</p>
+      </div>
+      <div class="wedding-carousel" aria-roledescription="карусель">
+        <button class="gallery-arrow gallery-prev" type="button" aria-label="Предыдущие фотографии">‹</button>
+        <div class="gallery-window">
+          <div class="gallery-track" id="weddingTrack"></div>
+        </div>
+        <button class="gallery-arrow gallery-next" type="button" aria-label="Следующие фотографии">›</button>
+      </div>
+      <div class="gallery-pagination" id="weddingPagination" aria-label="Выбрать страницу галереи"></div>
+      <p class="gallery-note">Фотографии — визуальные референсы. Стоимость указана ориентировочно и
+              зависит от площадки, состава декора и объёма работ.</p>
+      <a class="back-link" href="index.html#works">← к остальным работам</a>
+    </section>
+
+    <section id="theatreGallery" class="wedding-gallery" hidden aria-label="Примеры оформления кино и театра">
+      <div class="wedding-intro">
+        <p class="eyebrow">СЦЕНА, ОБРАЗ И АТМОСФЕРА</p>
+        <h1>Кино и театр</h1>
+        <p class="wedding-lead">Декорации и художественное оформление, которые помогают создать мир
+                  истории.</p>
+      </div>
+      <div class="wedding-carousel" aria-roledescription="карусель">
+        <button class="gallery-arrow gallery-prev" type="button" aria-label="Предыдущие фотографии">‹</button>
+        <div class="gallery-window"><div class="gallery-track" id="theatreTrack"></div></div>
+        <button class="gallery-arrow gallery-next" type="button" aria-label="Следующие фотографии">›</button>
+      </div>
+      <div class="gallery-pagination" id="theatrePagination" aria-label="Выбрать страницу галереи"></div>
+      <p class="gallery-note">Фотографии — визуальные референсы. Стоимость указана ориентировочно и
+              зависит от площадки, состава декора и объёма работ.</p>
+      <a class="back-link" href="index.html#works">← к остальным работам</a>
+    </section>
+
+    <section id="interiorGallery" class="wedding-gallery" hidden aria-label="Примеры оформления интерьеров">
+      <div class="wedding-intro">
+        <p class="eyebrow">ДЕТАЛИ, КОТОРЫЕ ПРЕОБРАЖАЮТ ПРОСТРАНСТВО</p>
+        <h1>Интерьер</h1>
+        <p class="wedding-lead">Художественное оформление интерьеров, витрин и особенных пространств.</p>
+      </div>
+      <div class="wedding-carousel" aria-roledescription="карусель">
+        <button class="gallery-arrow gallery-prev" type="button" aria-label="Предыдущие фотографии">‹</button>
+        <div class="gallery-window"><div class="gallery-track" id="interiorTrack"></div></div>
+        <button class="gallery-arrow gallery-next" type="button" aria-label="Следующие фотографии">›</button>
+      </div>
+      <div class="gallery-pagination" id="interiorPagination" aria-label="Выбрать страницу галереи"></div>
+      <p class="gallery-note">Фотографии — визуальные референсы. Стоимость указана ориентировочно и
+              зависит от площадки, состава декора и объёма работ.</p>
+      <a class="back-link" href="index.html#works">← к остальным работам</a>
+    </section>
+
+    <section id="simpleDetail" class="simple-detail">
+      <h1 id="simpleDetailTitle"></h1>
+      <div class="detail-image image-stack">
+        <img id="detailImageBack" src="" alt="">
+        <img id="detailImageFront" src="" alt="">
+      </div>
+      <a class="back-link" href="index.html#works">← к остальным работам</a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="footer-inner">
+      <p class="footer-heading">Информация:</p>
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="terms.html">Пользовательское соглашение</a>
+      <p class="footer-heading contacts-heading">Контакты:</p>
+      <a href="mailto:kkorobeynikova360@mail.ru">kkorobeynikova360@mail.ru</a>
+      <p>+7 (XXX) XXX XX-XX</p>
+      <p>г. Воронеж, ул. 20 лет Октября, д. 84</p>
+    </div>
+    <div class="copyright">© <span id="currentYear">2026</span> Korobeynikova. Все права защищены</div>
+  </footer>
+</body>
+</html>
