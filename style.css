@@ -1,0 +1,923 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap');
+
+.logo img {
+    width: 180px;
+    height: auto;
+    display: block;
+}
+
+:root {
+    --pink: #EDADAC;
+    --hero-pink: #DE8C8C;
+    --button-pink: #F0ACAA;
+    --dark-red: #912120;
+    --burgundy: #2A0101;
+    --text-red: #720503;
+    --muted: #7D5555;
+    --white: #FFFFFF;
+    --hover: #E58586;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-red);
+    background-color: #FFFFFF;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* хедер */
+
+.header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background-color: var(--pink);
+}
+
+.logo {
+    font-family: 'Oswald', sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--burgundy);
+    white-space: nowrap;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.navigation a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navigation a:hover {
+    color: var(--white);
+}
+
+.profile-button {
+    padding: 12px 22px;
+    border: 1px solid var(--text-red);
+    border-radius: 30px;
+    background: transparent;
+    color: var(--text-red);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.profile-button:hover {
+    background-color: var(--text-red);
+    color: var(--white);
+}
+
+.profile-icon {
+    margin-right: 5px;
+}
+
+
+/* главная */
+
+.hero {
+    min-height: 570px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background-color: var(--hero-pink);
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.subtitle {
+    margin-bottom: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    margin-bottom: 25px;
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.15;
+    font-weight: 600;
+    color: var(--burgundy);
+}
+
+.description {
+    max-width: 450px;
+    margin-bottom: 35px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--text-red);
+}
+
+.hero-image {
+    width: 45%;
+    max-width: 500px;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* баттон */
+
+.main-button {
+    display: inline-block;
+    padding: 16px 30px;
+    border: none;
+    border-radius: 3px;
+    background-color: var(--button-pink);
+    color: var(--burgundy);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background-color: var(--white);
+    transform: translateY(-2px);
+}
+
+
+
+
+.section-heading {
+    margin-bottom: 45px;
+    text-align: center;
+}
+
+.section-heading h2,
+.about h2 {
+    margin-bottom: 15px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 42px;
+    font-weight: 600;
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* каталог */
+
+.catalog {
+    padding: 90px 7%;
+    background-color: #EEADAD;
+}
+
+.product-category {
+    margin-bottom: 65px;
+}
+
+.product-category h3 {
+    margin-bottom: 25px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: var(--text-red);
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.product {
+    overflow: hidden;
+    background-color: var(--white);
+    box-shadow: 0 5px 20px rgba(80, 20, 20, 0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(80, 20, 20, 0.13);
+}
+
+.product img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h4 {
+    margin-bottom: 12px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.price {
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-red);
+}
+
+.product-link {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: var(--button-pink);
+    color: var(--burgundy);
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.product-link:hover {
+    background-color: var(--hover);
+}
+
+
+/* о нас */
+
+.about {
+    padding: 100px 10%;
+    text-align: center;
+    background-color: var(--pink);
+}
+
+.about-content {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.about h2 {
+    color: var(--burgundy);
+}
+
+.about-content > p:last-child {
+    font-size: 16px;
+    line-height: 2;
+}
+
+
+/* почему мы */
+
+.advantages {
+    padding: 90px 8%;
+    background-color: var(--dark-red);
+    color: var(--white);
+}
+
+.advantages .section-heading h2 {
+    color: var(--white);
+}
+
+.advantages .section-heading .subtitle {
+    color: var(--white);
+}
+
+.advantages-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+    text-align: center;
+}
+
+.advantage {
+    padding: 25px;
+}
+
+.advantage-icon {
+    margin-bottom: 20px;
+    font-size: 45px;
+}
+
+.advantage h3 {
+    margin-bottom: 15px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.advantage p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* футер */
+
+footer {
+    padding: 55px 8% 20px;
+    background-color: var(--burgundy);
+    color: var(--white);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer-logo {
+    margin-bottom: 15px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.footer-content p {
+    margin-bottom: 10px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.footer-contacts h3 {
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 12px;
+    text-align: center;
+}
+
+
+/* авторизацияя*/
+
+.auth-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: rgba(42, 1, 1, 0.65);
+}
+
+.auth-overlay.active {
+    display: flex;
+}
+
+.auth-box {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    background-color: var(--white);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.auth-box h2 {
+    margin-bottom: 25px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 32px;
+    text-align: center;
+}
+
+.auth-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: none;
+    color: var(--text-red);
+    font-size: 30px;
+}
+
+.auth-box input {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 14px;
+    border: 1px solid #E5C5C5;
+    outline: none;
+    font-family: inherit;
+}
+
+.auth-box input:focus {
+    border-color: var(--dark-red);
+}
+
+.auth-submit {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background-color: var(--dark-red);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.auth-switch {
+    margin-top: 20px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.auth-switch button {
+    margin-top: 8px;
+    border: none;
+    background: none;
+    color: var(--dark-red);
+    font-weight: 700;
+}
+
+
+
+
+.product-detail {
+    min-height: 600px;
+    padding: 80px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    background-color: #FFF9F8;
+}
+
+.product-detail-image img {
+    display: block;
+    width: 100%;
+    max-height: 550px;
+    object-fit: cover;
+}
+
+.product-detail-info h1 {
+    margin-bottom: 20px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 45px;
+    font-weight: 600;
+}
+
+.product-detail-info > p:not(.subtitle):not(.price) {
+    margin-bottom: 30px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.product-detail-info .price {
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.back-button {
+    display: block;
+    width: fit-content;
+    margin-top: 25px;
+    color: var(--text-red);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.back-button:hover {
+    text-decoration: underline;
+}
+
+
+/* верстка планшет */
+
+@media (max-width: 900px) {
+
+    .header {
+        padding: 15px 4%;
+    }
+
+    .navigation {
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 60px 5%;
+    }
+
+    .products {
+        gap: 20px;
+    }
+
+    .product img {
+        height: 240px;
+    }
+
+    .product-detail {
+        gap: 35px;
+    }
+
+}
+
+
+/* верстка*/
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        width: 80%;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .advantages-list {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .product-detail {
+        grid-template-columns: 1fr;
+    }
+
+    .product-detail-image {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .product-detail-info {
+        text-align: center;
+    }
+
+    .back-button {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
+
+
+/* АДАПТАЦИЯ ДЛЯ МАЛЕНЬКИХ ЭКРАНОВ */
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+
+    .profile-button {
+        padding: 10px 15px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .catalog {
+        padding: 65px 5%;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product img {
+        height: 280px;
+    }
+
+    .section-heading h2,
+    .about h2 {
+        font-size: 34px;
+    }
+
+    .auth-box {
+        padding: 35px 22px;
+    }
+
+}
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.product {
+    background: #fff;
+    padding: 18px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(80, 20, 20, 0.08);
+}
+
+.product img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-info {
+    padding: 20px 5px 5px;
+}
+
+.product-info h4 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 21px;
+    color: #720503;
+    margin-bottom: 12px;
+}
+
+.product .price {
+    font-size: 19px;
+    font-weight: 700;
+    color: #720503;
+    margin-bottom: 18px;
+}
+
+.product-link {
+    display: block;
+    padding: 18px;
+    background: #DE8C8C;
+    color: #720503;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.product-link:hover {
+    background: #E58586;
+}
+
+/* Планшеты */
+@media (max-width: 768px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .product img {
+        height: 280px;
+    }
+}
+
+/* Телефоны */
+@media (max-width: 480px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ШРИФТЫ ИЗ МАКЕТА */
+.about h2,
+.advantages h2,
+.advantages h3,
+footer h2,
+footer h3 {
+    font-family: 'Oswald', sans-serif;
+}
+
+/* БЛОК О НАС */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    padding: 45px 7%;
+    background: #EDADAC;
+}
+
+.about-image {
+    width: 48%;
+    flex-shrink: 0;
+}
+
+.about-image img {
+    width: 100%;
+    height: 265px;
+    object-fit: cover;
+    border-radius: 25px 25px 25px 0;
+    display: block;
+}
+
+.about-content {
+    max-width: 430px;
+    color: #720503;
+}
+
+.about-content .subtitle {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.about-content h2 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.about-content > p:not(.subtitle) {
+    font-size: 15px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.about-button {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #720503;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* ПРЕИМУЩЕСТВА */
+.advantages {
+    background: #912120;
+    padding: 55px 4%;
+}
+
+.advantages > h2 {
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    margin-bottom: 45px;
+}
+
+.advantages-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.advantage-card {
+    background: white;
+    min-height: 200px;
+    padding: 20px 14px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.advantage-card h3 {
+    color: #DE8C8C;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.advantage-card p {
+    color: #1B1010;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+/* ПОДВАЛ */
+footer {
+    background: #2A0101;
+    color: #7D5555;
+    text-align: center;
+    padding: 35px 20px 15px;
+}
+
+footer h2 {
+    color: #DE8C8C;
+    font-size: 25px;
+    margin-bottom: 35px;
+}
+
+footer h3 {
+    color: #912120;
+    font-size: 25px;
+    margin-bottom: 55px;
+}
+
+.footer-contacts {
+    font-size: 13px;
+    line-height: 1.3;
+    margin-bottom: 45px;
+}
+
+.footer-contacts a {
+    color: #7D5555;
+}
+
+footer .copyright {
+    font-size: 13px;
+}
+
+/* адаптивная верстка телефон */
+@media (max-width: 768px) {
+    .about {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .about-content {
+        max-width: 100%;
+    }
+
+    .advantages-list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+.advantage-card img {
+    display: block;
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin-bottom: 15px;
+}
+.advantage-card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.footer-contacts a {
+    color: #7D5555;
+    text-decoration: underline;
+    transition: color 0.3s;
+}
+
+.footer-contacts a:hover {
+    color: #DE8C8C;
+}
+
+

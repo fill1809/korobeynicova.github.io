@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Товар — Dionis-flower</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Хедер -->
+<header class="header">
+
+    <a href="index.html" class="logo">
+        <img src="images/dionis-flow.svg" alt="Dionis-flower">
+    </a>
+
+    <nav class="navigation">
+        <a href="index.html">Главная</a>
+        <a href="index.html#catalog">Каталог</a>
+        <a href="index.html#about">О нас</a>
+        <a href="index.html#contacts">Контакты</a>
+    </nav>
+
+    <button class="profile-button" id="openAuth">
+        <span class="profile-icon"> </span>
+        Профиль
+    </button>
+
+</header>
+
+
+<!-- Инфа о товаре -->
+<main>
+
+    <section class="product-detail">
+
+        <div class="product-detail-image">
+            <img id="detailImage" src="" alt="Фото товара">
+        </div>
+
+        <div class="product-detail-info">
+
+            <p class="subtitle" id="detailCategory"></p>
+
+            <h1 id="detailName">
+                Название товара
+            </h1>
+
+            <p class="price" id="detailPrice"></p>
+
+            <p id="detailDescription"></p>
+
+            <button class="main-button" id="makeOrder">
+                ЗАКАЗАТЬ
+            </button>
+
+            <a href="index.html#catalog" class="back-button">
+                Вернуться в каталог
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- Футер -->
+<footer id="contacts">
+    <h2>Dionis-flower</h2>
+
+    <h3>Подарите кому-то улыбку &lt;3</h3>
+
+    <div class="footer-contacts">
+        <p>Цветочный магазин в городе Воронеж</p>
+        <a href="tel:+79610701701" class="footer__phone">+7 (961) 070-17-01</a>
+        <p>Адрес: г. Воронеж</p>
+        <a href="https://vk.ru/ffdd202" target="_blank" rel="noopener noreferrer">Мы в ВКонтакте</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Dionis-flower. Все права защищены.
+    </p>
+</footer>
+
+
+<!-- Профиль -->
+<div class="auth-overlay" id="authModal">
+
+    <div class="auth-box">
+
+        <button
+                class="auth-close"
+                id="closeAuth"
+                aria-label="Закрыть"
+        >
+            &times;
+        </button>
+
+        <h2 id="authTitle">Вход</h2>
+
+        <form id="authForm">
+
+            <input
+                    type="email"
+                    id="authEmail"
+                    placeholder="Электронная почта"
+                    required
+            >
+
+            <input
+                    type="password"
+                    id="authPassword"
+                    placeholder="Пароль"
+                    required
+            >
+
+            <button type="submit" class="auth-submit">
+                Войти
+            </button>
+
+        </form>
+
+        <p class="auth-switch">
+
+                <span id="authSwitchText">
+                    Нет аккаунта?
+                </span>
+
+            <button type="button" id="switchAuth">
+                Зарегистрироваться
+            </button>
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
